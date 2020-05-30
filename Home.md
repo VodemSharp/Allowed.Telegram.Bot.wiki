@@ -1,0 +1,1 @@
+![Allowed.Telegram.Bot](Images/icon.png)
