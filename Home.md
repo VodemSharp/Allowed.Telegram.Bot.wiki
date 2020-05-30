@@ -1,1 +1,1 @@
-![Allowed.Telegram.Bot](Images/icon.png)
+## Allowed.Telegram.Bot: Controller system for telegram bots.
